@@ -52,7 +52,7 @@ a:hover { color: var(--moss); border-color: var(--moss); }
 h1 {
   font-family: "Fraunces", Georgia, serif;
   font-weight: 400;
-  font-size: clamp(56px, 8vw, 104px);
+  font-size: clamp(64px, 9vw, 124px);
   line-height: .95;
   letter-spacing: -.02em;
   margin: 0 0 22px;
@@ -114,5 +114,5 @@ footer a.quiet { border: 0; color: var(--muted); }
 }
 
 /* lowercase headings and navigation */
-h1, h2, .nav, .paper .back { text-transform: lowercase; }
+h2, .nav, .paper .back { text-transform: lowercase; }
 section.block h2 small { text-transform: none; }
