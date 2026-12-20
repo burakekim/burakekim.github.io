@@ -84,10 +84,10 @@ section.block h2 {
 section.block h2 small { display: block; font-family: "IBM Plex Sans", Arial, sans-serif; font-size: 14px; color: var(--muted); margin-top: 12px; }
 
 .work { list-style: none; margin: 0; padding: 0; }
-.work li { padding: 18px 0; border-top: 1px solid var(--line); }
-.work li:last-child { border-bottom: 1px solid var(--line); }
-.work .title { font-weight: 500; display: block; }
-.work .venue { display: block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--moss); margin-top: 4px; }
+.work li { padding: 0; margin: 0 0 26px; }
+
+.work .title { font-weight: 500; display: block; border: 0; }
+.work .venue { display: block; color: var(--muted); font-size: 15px; }
 .work .meta { color: var(--muted); font-size: 15px; }
 .work .me { color: var(--ink); font-weight: 500; }
 .work .where { display: inline-block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--moss); margin-right: 8px; }
@@ -118,3 +118,9 @@ h2, .nav, .paper .back { text-transform: lowercase; }
 section.block h2 small { text-transform: none; }
 
 .work .venue.lower { text-transform: none; }
+
+/* publications: heading above a plain list */
+section.block#publications { display: block; }
+section.block#publications h2 { margin-bottom: 32px; }
+section.block#publications h2 small { display: inline; margin-left: 12px; }
+.work { max-width: 46em; }
