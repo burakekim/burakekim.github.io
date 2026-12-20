@@ -86,7 +86,8 @@ section.block h2 small { display: block; font-family: "IBM Plex Sans", Arial, sa
 .work { list-style: none; margin: 0; padding: 0; }
 .work li { padding: 18px 0; border-top: 1px solid var(--line); }
 .work li:last-child { border-bottom: 1px solid var(--line); }
-.work .title { font-weight: 500; }
+.work .title { font-weight: 500; display: block; }
+.work .venue { display: block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--moss); margin-top: 4px; }
 .work .meta { color: var(--muted); font-size: 15px; }
 .work .me { color: var(--ink); font-weight: 500; }
 .work .where { display: inline-block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--moss); margin-right: 8px; }
