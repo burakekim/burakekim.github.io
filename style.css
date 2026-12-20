@@ -116,3 +116,5 @@ footer a.quiet { border: 0; color: var(--muted); }
 /* lowercase headings and navigation */
 h2, .nav, .paper .back { text-transform: lowercase; }
 section.block h2 small { text-transform: none; }
+
+.work .venue.lower { text-transform: none; }
