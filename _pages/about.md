@@ -48,6 +48,8 @@ I am a PhD student and Research Associate at the University of the Bundeswehr Mu
 
 ## Publications
 
+- **Burak Ekim**, 2026. *Geospatial Deep Learning for Large Scale Naturalness Mapping*. Doctoral dissertation, Universität der Bundeswehr München. [PDF](/files/Ekim_PhD_Thesis.pdf), [Abstract](/phd-thesis/), [Zenodo](https://doi.org/10.5281/zenodo.25464456).
+
 - **Burak Ekim**, Michael Schmitt, 2024. *Deep Occlusion Framework for Multimodal Earth Observation Data*. [Paper](https://ieeexplore.ieee.org/document/10680581).
 
 - **Burak Ekim**, Michael Schmitt, 2024. *Mapping Land Naturalness from Sentinel-2 Using Deep Contextual and Geographical Priors*. ICLR Tackling Climate Change with Machine Learning Workshop. [Paper](https://arxiv.org/abs/2406.19302).
