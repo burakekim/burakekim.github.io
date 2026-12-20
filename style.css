@@ -94,6 +94,7 @@ section.block h2 small { display: block; font-family: "IBM Plex Sans", Arial, sa
 .contact p { margin: 0 0 8px; }
 
 footer { margin-top: 112px; font-size: 13px; color: var(--muted); }
+footer a.quiet { border: 0; color: var(--muted); }
 
 /* Thesis page */
 .paper h1 { font-size: clamp(38px, 5vw, 60px); line-height: 1.05; margin-bottom: 18px; }
