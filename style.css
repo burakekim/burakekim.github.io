@@ -124,3 +124,5 @@ section.block#publications { display: block; }
 section.block#publications h2 { margin-bottom: 32px; }
 section.block#publications h2 small { display: inline; margin-left: 12px; }
 .work { max-width: 46em; }
+section.block.contact { display: block; }
+section.block.contact h2 { margin-bottom: 20px; }
