@@ -16,7 +16,7 @@ a:hover { text-decoration: underline; }
 
 .wrap { max-width: 1180px; margin: 0 auto; padding: 50px 30px 80px; }
 
-.hero { display: grid; grid-template-columns: 485px minmax(0, 1fr); gap: 44px; align-items: start; }
+.hero { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 44px; align-items: start; }
 .photo { margin: 0; }
 .portrait { display: block; width: 100%; height: auto; }
 .photo figcaption { margin-top: 10px; font-size: 14px; color: #888; font-style: italic; }
@@ -62,7 +62,7 @@ aside p { margin: 0 0 4px; }
   .hero, .lower { grid-template-columns: 1fr; gap: 22px; }
   .lower { margin-top: 44px; gap: 40px; }
   .wrap { padding: 40px 0 60px; }
-  .portrait { width: calc(100% - 24px); margin: 0 auto; }
+  .portrait { width: calc(100% - 60px); max-width: 360px; margin: 0 30px; }
   .photo figcaption { padding: 0 30px; }
   .hero > div, .lower { padding: 0 30px; }
   h1 { font-size: 56px; margin-top: 4px; }
