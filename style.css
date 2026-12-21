@@ -58,11 +58,6 @@ aside p { margin: 0 0 4px; }
 .beyond ul { margin: 0 0 14px; padding-left: 1.2em; }
 .beyond li { margin: 0; }
 
-.snap { margin: 34px 0 0; max-width: 560px; }
-.snap img { display: block; width: 100%; height: auto; }
-.snap figcaption { margin-top: 8px; font-size: 14px; color: #888; font-style: italic; }
-aside .snap { margin-top: 26px; }
-
 @media (max-width: 860px) {
   .beyond { padding: 0 30px; }
   .wrap { padding: 24px 20px 60px; }
