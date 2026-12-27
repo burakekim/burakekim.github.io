@@ -38,7 +38,7 @@ h2 .small { font-size: 18px; font-weight: 300; color: #2a8fd0; }
 .work .title::after { content: "."; }
 .work .meta, .work .venue { display: block; color: #333; }
 .work .venue::after { content: "."; }
-.work .me { text-decoration: underline; text-underline-offset: 2px; }
+.work .me { font-style: italic; }
 .work .meta a { text-decoration: underline; }
 .work .meta a:hover { text-decoration: none; }
 
